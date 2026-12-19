@@ -10,3 +10,7 @@ Instaladores oficiales de **automta mesh**: inteligencia artificial que corre en
 Descárgalos en [Releases](../../releases). Cada versión incluye `SHA256SUMS.txt` para comprobar los archivos.
 
 © 2026 Julio César Vázquez Lozano. Todos los derechos reservados. Este repositorio solo distribuye los instaladores; el código fuente no es público.
+
+## Privacidad
+
+Todo funciona en tu equipo. Lee el [aviso de privacidad](./PRIVACY.md) (español e inglés).
