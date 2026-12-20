@@ -2,7 +2,7 @@
 
 Última actualización: 19 de diciembre de 2026
 
-automta mesh es un asistente de inteligencia artificial que funciona **en tu propio equipo**: la app de escritorio (Mac, Windows y Linux) y la app del teléfono y la tableta (iPhone, iPad y Android). Este aviso explica qué datos usa y a dónde van. Lo responsable de este software es **Julio César Vázquez Lozano** (contacto: julio@automta.ai).
+automta mesh es un asistente de inteligencia artificial que funciona **en tu propio equipo**: la app de escritorio (Mac, Windows y Linux) y la app del teléfono y la tableta (iPhone, iPad y Android). Este aviso explica qué datos usa y a dónde van. El responsable de este software es **AUTOMTA IA, SOLUTIONS, S.A.P.I. DE C.V.**, con domicilio en Calle Ixcateopan 102 Depto 2, Colonia Letrán Valle, Alcaldía Benito Juárez, Ciudad de México, C.P. 03650 (contacto: contacto@automta.ai). Versión en línea: https://automta.ai/automta-mesh/privacidad
 
 ## Lo esencial
 
@@ -65,7 +65,7 @@ Si cambia lo que la app hace con tus datos, actualizaremos este aviso y su fecha
 
 Last updated: December 19, 2026
 
-automta mesh is an AI assistant that runs **on your own device**: the desktop app (Mac, Windows, Linux) and the phone and tablet app (iPhone, iPad, Android). The person responsible for this software is **Julio César Vázquez Lozano** (contact: julio@automta.ai).
+automta mesh is an AI assistant that runs **on your own device**: the desktop app (Mac, Windows, Linux) and the phone and tablet app (iPhone, iPad, Android). The party responsible for this software is **AUTOMTA IA, SOLUTIONS, S.A.P.I. DE C.V.**, Calle Ixcateopan 102 Depto 2, Colonia Letrán Valle, Benito Juárez, Mexico City, 03650, Mexico (contact: contacto@automta.ai). Online: https://automta.ai/automta-mesh/privacidad
 
 - **Your chats, documents, memory, photos, audio and transcripts are stored only on your device.** We do not receive or store them on any server.
 - **No accounts, ads or analytics.** The app does not track you or share data with third parties for advertising.
@@ -74,4 +74,4 @@ automta mesh is an AI assistant that runs **on your own device**: the desktop ap
 - **Permissions** (camera, photos, microphone and speech recognition, contacts, calendar write-only, reminders) are requested only when you use the feature that needs them. Transcription happens on the device; audio is deleted after transcribing. Nothing is sent, scheduled or saved outside the app without your approval.
 - **Meeting recording** is off by default; you must confirm that everyone was told, it captures everything nearby, and by default only the minutes are kept.
 - **Deleting data:** everything lives on your device; use the delete options in the app or uninstall it.
-- Contact: julio@automta.ai
+- Contact: contacto@automta.ai
